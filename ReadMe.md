@@ -11,8 +11,6 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,50:161b22,100:0d1117&text=Sayuri%20Ghosh&fontColor=e6edf3&fontSize=44&fontAlignY=35&desc=AI%2FML%20engineer%20%C2%B7%20software%20developer%20%C2%B7%20builder&descSize=15&descAlignY=55&animation=fadeIn" alt="header"/>
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=1600&color=7EE787&center=true&vCenter=true&multiline=false&width=720&height=30&lines=building+AI+systems+that+work+in+the+real+world;AI%2FML+%C2%B7+software+engineering+%C2%B7+full-stack+development;computer+vision+%C2%B7+NLP+%C2%B7+generative+AI;model+%E2%86%92+API+%E2%86%92+database+%E2%86%92+product+%E2%86%92+deployment" alt="typing"/>
 
 <br/><br/>
