@@ -25,6 +25,7 @@
 </div>
 
 <img src="./assets/profile.svg" width="100%"/>
+<img src="./assets/projects.svg" width="100%" >
 
 
 ## <samp>$ ls ~/projects</samp>
