@@ -364,39 +364,19 @@ Combines drone management, field monitoring, computer vision and AI inference in
 <br/>
 
 <br/>
+## <samp>$ git log --stat</samp>
 
-## \<samp>$ git log --stat\</samp>
+<div align="center">
 
-\<div align="center">
+<h3>🟢 GitHub Activity</h3>
 
-\<table width="90%"> \<tr> \<td align="center">
+<samp>Building consistently across AI/ML, software engineering,<br/>
+data engineering and full-stack development.</samp>
 
-### 🟢 GitHub Activity
+<br/><br/>
 
-\<br/>
+<a href="https://github.com/sghosh-04?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View%20Projects-161b22?style=for-the-badge&logo=github&logoColor=7ee787" alt="Repositories"/></a>
 
-\<samp>
-Building consistently across AI/ML, software engineering,
-data engineering and full-stack development.
-\</samp>
+</div>
 
-\<br/>\<br/>
-
-\<a href="[https://github.com/sghosh-04](https://github.com/sghosh-04)">
-\<img src="[https://img.shields.io/badge/Repositories-View%20Projects-161b22?style=for-the-badge&logo=github&logoColor=7ee787](https://img.shields.io/badge/Repositories-View%20Projects-161b22?style=for-the-badge\&logo=github\&logoColor=7ee787)" alt="Repositories"/>
-\</a>
-
- 
-
-\<a href="[https://github.com/sghosh-04?tab=stars](https://github.com/sghosh-04?tab=stars)">
-\<img src="[https://img.shields.io/badge/Explore-My%20Work-161b22?style=for-the-badge&logo=github&logoColor=7ee787](https://img.shields.io/badge/Explore-My%20Work-161b22?style=for-the-badge\&logo=github\&logoColor=7ee787)" alt="My work"/>
-\</a>
-
-\</td>
-\</tr>
-\</table>
-
-\</div>
-
-\<br/>
-
+<br/>
