@@ -87,7 +87,7 @@ I enjoy working across the engineering lifecycle — from understanding data and
 <td width="36%" valign="middle" align="center">
 
 <img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="230" alt="coding"/>
-@@ -80,178 +82,170 @@ Research & Applied AI
+Research & Applied AI
 <sub><samp>// learning → building → shipping</samp></sub>
 
 </td>
@@ -287,7 +287,7 @@ Combines drone management, field monitoring, computer vision and AI inference in
 
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv&theme=dark&perline=4" alt="AI ML"/>
 
-@@ -261,7 +255,7 @@ Machine Learning · Deep Learning · CNNs · Computer Vision · NLP · LLMs · G
+-261,7 +255,7 Machine Learning · Deep Learning · CNNs · Computer Vision · NLP · LLMs · G
 
 <br/><br/>
 
@@ -295,7 +295,7 @@ Combines drone management, field monitoring, computer vision and AI inference in
 
 <img src="https://skillicons.dev/icons?i=python,java,js,ts,c,html,css&theme=dark&perline=7" alt="languages"/>
 
-@@ -270,10 +264,12 @@ Python for AI/ML · Java for DSA · JavaScript/TypeScript for applications
+-270,10 +264,12 Python for AI/ML · Java for DSA · JavaScript/TypeScript for applications
 </sub>
 
 </td>
@@ -308,7 +308,7 @@ Combines drone management, field monitoring, computer vision and AI inference in
 
 <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,nextjs,react&theme=dark&perline=5" alt="software engineering"/>
 
-@@ -283,7 +279,7 @@ REST APIs · Backend Development · Full-Stack Development · API Integration ·
+-283,7 +279,7 REST APIs · Backend Development · Full-Stack Development · API Integration ·
 
 <br/><br/>
 
@@ -316,7 +316,7 @@ Combines drone management, field monitoring, computer vision and AI inference in
 
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,aws,azure,git,github&theme=dark&perline=8" alt="data infrastructure"/>
 
-@@ -292,27 +288,65 @@ PostgreSQL · MongoDB · Redis · Docker · AWS · Azure · Git · CI/CD · Clou
+-292,27 +288,65 PostgreSQL · MongoDB · Redis · Docker · AWS · Azure · Git · CI/CD · Clou
 </sub>
 
 </td>
