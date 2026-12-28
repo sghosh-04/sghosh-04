@@ -365,149 +365,38 @@ Combines drone management, field monitoring, computer vision and AI inference in
 
 <br/>
 
-## <samp>$ git log --stat</samp>
+## \<samp>$ git log --stat\</samp>
 
-<div align="center">
+\<div align="center">
 
-<table width="90%">
-<tr>
-<td align="center">
+\<table width="90%"> \<tr> \<td align="center">
 
 ### 🟢 GitHub Activity
 
-<br/>
+\<br/>
 
-<samp>
+\<samp>
 Building consistently across AI/ML, software engineering,
 data engineering and full-stack development.
-</samp>
+\</samp>
 
-@@ -322,7 +356,7 @@ data engineering and full-stack development.
-<img src="https://img.shields.io/badge/Repositories-View%20Projects-161b22?style=for-the-badge&logo=github&logoColor=7ee787" alt="Repositories"/>
-</a>
+\<br/>\<br/>
 
-&nbsp;
+\<a href="[https://github.com/sghosh-04](https://github.com/sghosh-04)">
+\<img src="[https://img.shields.io/badge/Repositories-View%20Projects-161b22?style=for-the-badge&logo=github&logoColor=7ee787](https://img.shields.io/badge/Repositories-View%20Projects-161b22?style=for-the-badge\&logo=github\&logoColor=7ee787)" alt="Repositories"/>
+\</a>
 
-<a href="https://github.com/sghosh-04?tab=stars">
-<img src="https://img.shields.io/badge/Explore-My%20Work-161b22?style=for-the-badge&logo=github&logoColor=7ee787" alt="My work"/>
-@@ -336,6 +370,7 @@ data engineering and full-stack development.
+ 
 
-<table width="90%">
-<tr>
+\<a href="[https://github.com/sghosh-04?tab=stars](https://github.com/sghosh-04?tab=stars)">
+\<img src="[https://img.shields.io/badge/Explore-My%20Work-161b22?style=for-the-badge&logo=github&logoColor=7ee787](https://img.shields.io/badge/Explore-My%20Work-161b22?style=for-the-badge\&logo=github\&logoColor=7ee787)" alt="My work"/>
+\</a>
 
-<td align="center" width="25%">
-<h3>AI / ML</h3>
-<sub>Computer Vision<br/>NLP · LLMs<br/>Deep Learning</sub>
-@@ -355,68 +390,45 @@ data engineering and full-stack development.
-<h3>Cloud</h3>
-<sub>AWS · Docker<br/>CI/CD<br/>Deployment</sub>
-</td>
+\</td>
+\</tr>
+\</table>
 
-</tr>
-</table>
+\</div>
 
-</div>
+\<br/>
 
-<br/>
-
-
-
-## <samp>$ cat achievements.md</samp>
-
-<div align="center">
-
-| achievement | details |
-|:---|:---|
-| 🚀 **AI Bharat Hackathon** | National Final Round |
-| 🏆 **Hack Fusion** | 2nd Runner Up |
-| ⭐ **HackArena 3.0** | National Finalist |
-| 🇮🇳 **Smart India Hackathon 2025** | College Qualifier |
-| 🇮🇳 **Smart India Hackathon 2024** | College Qualifier |
-| 🎓 **Department Rank 3rd** | CSE-AI · 2024–25 |
-| 📚 **CGPA 9.3 / 10** | Institute of Engineering & Management |
-</div>
-<br/>
-## <samp>$ cat engineering.md</samp>
-
-<table border="0" width="100%">
-
-<tr>
-
-<td valign="top" width="33%" align="center">
-
-<kbd>&nbsp;01&nbsp;</kbd>
-
-<br/><br/>
-
-**MODEL**
-
-<sub><samp>intelligence</samp></sub>
-
-@@ -428,11 +440,11 @@ Build models that solve meaningful problems and understand how they behave beyon
-
-<td valign="top" width="33%" align="center">
-
-<kbd>&nbsp;02&nbsp;</kbd>
-
-<br/><br/>
-
-**ENGINEER**
-
-<sub><samp>reliability</samp></sub>
-
-@@ -444,11 +456,11 @@ Turn models into APIs, services, databases and applications that people can actu
-
-<td valign="top" width="33%" align="center">
-
-<kbd>&nbsp;03&nbsp;</kbd>
-
-<br/><br/>
-
-**SHIP**
-
-<sub><samp>impact</samp></sub>
-
-@@ -457,28 +469,42 @@ SHIP
-A good idea becomes valuable when it survives deployment and works in the real world.
-
-</td>
-
-</tr>
-
-</table>
-
-<br/>
-
-## <samp>$ cat philosophy.md</samp>
-
-> <samp>AI is only one layer of the system.</samp>
-
-I like working at the intersection of **intelligence and engineering**.
-
-The model matters.
-
-But so do the API, database, architecture, security, deployment, user experience and everything that makes the system reliable.
-
-My goal is to build software where **AI is not just a feature — it is part of a well-engineered product.**
-
-<br/>
-
-## <samp>$ echo $CONTACT</samp>
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/sayurighosh/">
-<img src="https://img.shields.io/badge/-LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="linkedin"/>
-</a>&nbsp;
-
-<a href="mailto:sayurighosh2021@gmail.com">
-<img src="https://img.shields.io/badge/-sayurighosh2021%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=8b949e" alt="email"/>
-</a>&nbsp;
-
-<a href="https://github.com/sghosh-04">
-<img src="https://img.shields.io/badge/-GitHub-0d1117?style=flat-square&logo=github&logoColor=c9d1d9" alt="github"/>
-</a>
-
-<br/><br/>
-<br/>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:0d1117,100:161b22&section=footer" alt="footer"/>
