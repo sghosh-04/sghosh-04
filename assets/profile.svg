@@ -1,5 +1,5 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 295" width="960" height="295">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330">
   <defs>
     <style>
       @keyframes beat {
@@ -11,70 +11,62 @@
     </style>
   </defs>
 
-  <rect width="960" height="295" fill="#0d1117" stroke="#2d3b4e" stroke-width="2"/>
+  <rect width="960" height="330" fill="#0d1117" stroke="#2d3b4e" stroke-width="2"/>
 
   <!-- Header -->
   <text x="24" y="34" fill="#fbbf24" font-size="22" font-weight="bold">Author's note</text>
   <line x1="20" y1="46" x2="940" y2="46" stroke="#1f2937" stroke-width="2"/>
 
-  <!-- Author Profile -->
-  <rect x="24" y="64" width="218" height="210" fill="#111827" stroke="#374151" stroke-width="1.5"/>
-  <rect x="62" y="84" width="142" height="118" fill="#1e293b" stroke="#2ec4b6" stroke-width="2"/>
+  <!-- Profile -->
+  <rect x="24" y="64" width="218" height="250" fill="#111827" stroke="#374151" stroke-width="1.5"/>
+  <rect x="62" y="84" width="142" height="145" fill="#1e293b" stroke="#2ec4b6" stroke-width="2"/>
+  <text x="133" y="169" text-anchor="middle" fill="#70e000" font-size="44" font-weight="bold">&gt;_</text>
+  <text class="hearts" x="133" y="258" text-anchor="middle" fill="#ef4444" font-size="16">❤ ❤ ❤ ❤ ❤</text>
+  <text x="133" y="280" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="bold">SAYURI GHOSH</text>
+  <text x="133" y="299" text-anchor="middle" fill="#64748b" font-size="10">@sghosh-04</text>
 
-  <text x="133" y="148" text-anchor="middle" fill="#70e000" font-size="44" font-weight="bold">&gt;_</text>
+  <!-- Details -->
+  <rect x="260" y="64" width="676" height="126" fill="#111827" stroke="#374151" stroke-width="1.5"/>
 
-  <text class="hearts" x="133" y="232" text-anchor="middle" fill="#ef4444" font-size="16">❤ ❤ ❤ ❤ ❤</text>
-  <text x="133" y="250" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="bold">SAYURI GHOSH</text>
-  <text x="133" y="265" text-anchor="middle" fill="#64748b" font-size="10">@sghosh-04</text>
+  <text x="280" y="89" fill="#64748b" font-size="11" font-weight="bold">SETTING</text>
+  <text x="365" y="89" fill="#70e000" font-size="12" font-weight="bold">Institute of Engineering and Management, Kolkata</text>
+  <line x1="276" y1="99" x2="920" y2="99" stroke="#1f2937"/>
 
-  <!-- Author Details -->
-  <rect x="260" y="64" width="676" height="106" fill="#111827" stroke="#374151" stroke-width="1.5"/>
+  <text x="280" y="119" fill="#64748b" font-size="11" font-weight="bold">DEGREE</text>
+  <text x="365" y="119" fill="#38bdf8" font-size="12" font-weight="bold">B.Tech · Computer Science &amp; Engineering (AI)</text>
+  <line x1="276" y1="129" x2="920" y2="129" stroke="#1f2937"/>
 
-  <text x="280" y="88" fill="#64748b" font-size="11" font-weight="bold">SETTING</text>
-  <text x="365" y="88" fill="#70e000" font-size="12" font-weight="bold">Institute of Engineering and Management, Kolkata</text>
+  <text x="280" y="149" fill="#64748b" font-size="11" font-weight="bold">GUILD</text>
+  <text x="365" y="149" fill="#fbbf24" font-size="12" font-weight="bold">PwC WLDP · McKinsey Forward 2026</text>
+  <line x1="276" y1="159" x2="920" y2="159" stroke="#1f2937"/>
 
-  <line x1="276" y1="98" x2="920" y2="98" stroke="#1f2937"/>
-
-  <text x="280" y="116" fill="#64748b" font-size="11" font-weight="bold">DEGREE</text>
-  <text x="365" y="116" fill="#38bdf8" font-size="12" font-weight="bold">B.Tech · Computer Science &amp; Engineering (AI)</text>
-
-  <line x1="276" y1="126" x2="920" y2="126" stroke="#1f2937"/>
-
-  <text x="280" y="144" fill="#64748b" font-size="11" font-weight="bold">AFFILIATIONS</text>
-  <text x="385" y="144" fill="#fbbf24" font-size="11" font-weight="bold">PwC WLDP · McKinsey Forward 2026</text>
-
-  <line x1="276" y1="152" x2="920" y2="152" stroke="#1f2937"/>
-
-  <text x="280" y="164" fill="#64748b" font-size="11" font-weight="bold">CHAPTER</text>
-  <text x="365" y="164" fill="#f8fafc" font-size="12" font-weight="bold">IETE Student Chapter Organiser</text>
+  <text x="280" y="179" fill="#64748b" font-size="11" font-weight="bold">CHAPTER</text>
+  <text x="365" y="179" fill="#f8fafc" font-size="12" font-weight="bold">IETE Student Chapter Organiser</text>
 
   <!-- Genre and Plot -->
-  <rect x="260" y="182" width="676" height="92" fill="#111827" stroke="#374151" stroke-width="1.5"/>
+  <rect x="260" y="202" width="676" height="112" fill="#111827" stroke="#374151" stroke-width="1.5"/>
 
-  <text x="280" y="204" fill="#64748b" font-size="11" font-weight="bold">GENRE</text>
-  <text x="350" y="204" fill="#cbd5e1" font-size="12" font-weight="bold">AI · Backend · Data</text>
+  <text x="280" y="229" fill="#64748b" font-size="11" font-weight="bold">GENRE</text>
+  <text x="365" y="229" fill="#cbd5e1" font-size="12" font-weight="bold">AI · Backend · Data</text>
 
-  <line x1="276" y1="214" x2="920" y2="214" stroke="#1f2937"/>
+  <line x1="276" y1="242" x2="920" y2="242" stroke="#1f2937"/>
 
-  <text x="280" y="238" fill="#64748b" font-size="11" font-weight="bold">PLOT</text>
-  <text x="350" y="238" fill="#70e000" font-size="12" font-weight="bold">Building agentic AI, RAG pipelines</text>
-  <text x="350" y="254" fill="#70e000" font-size="12" font-weight="bold">and intelligent data platforms.</text>
+  <text x="280" y="269" fill="#64748b" font-size="11" font-weight="bold">PLOT</text>
+  <text x="365" y="269" fill="#70e000" font-size="12" font-weight="bold">Building agentic AI, RAG pipelines</text>
+  <text x="365" y="287" fill="#70e000" font-size="12" font-weight="bold">and intelligent data platforms.</text>
 
-  <!-- Skill Categories -->
-  <text x="700" y="204" fill="#64748b" font-size="10" font-weight="bold">AUTHOR'S TOOLKIT</text>
+  <!-- Toolkit -->
+  <text x="700" y="229" fill="#64748b" font-size="10" font-weight="bold">AUTHOR'S TOOLKIT</text>
 
-  <rect x="614" y="215" width="302" height="1" fill="#1f2937"/>
+  <text x="614" y="258" fill="#cbd5e1" font-size="10" font-weight="bold">PYTHON / LLMs / RAG</text>
+  <text x="914" y="258" text-anchor="end" fill="#70e000" font-size="10" font-weight="bold">CORE</text>
 
-  <text x="614" y="235" fill="#cbd5e1" font-size="11" font-weight="bold">PYTHON / LLMs / RAG</text>
-  <text x="914" y="235" text-anchor="end" fill="#70e000" font-size="10" font-weight="bold">CORE</text>
+  <text x="614" y="278" fill="#cbd5e1" font-size="10" font-weight="bold">FASTAPI / NODE.JS / AWS</text>
+  <text x="914" y="278" text-anchor="end" fill="#38bdf8" font-size="10" font-weight="bold">BUILD</text>
 
-  <text x="614" y="255" fill="#cbd5e1" font-size="11" font-weight="bold">FASTAPI / NODE.JS / AWS</text>
-  <text x="914" y="255" text-anchor="end" fill="#38bdf8" font-size="10" font-weight="bold">BUILD</text>
+  <text x="614" y="298" fill="#cbd5e1" font-size="10" font-weight="bold">SQL / POSTGRESQL / BI</text>
+  <text x="914" y="298" text-anchor="end" fill="#fbbf24" font-size="10" font-weight="bold">ANALYSE</text>
 
-  <text x="280" y="235" fill="#cbd5e1" font-size="11" font-weight="bold">SQL / POSTGRESQL / POWER BI</text>
-  <text x="580" y="235" text-anchor="end" fill="#fbbf24" font-size="10" font-weight="bold">ANALYSE</text>
-
-  <text x="280" y="255" fill="#cbd5e1" font-size="11" font-weight="bold">DSA / JAVA / GIT</text>
-  <text x="580" y="255" text-anchor="end" fill="#f87171" font-size="10" font-weight="bold">PRACTISE</text>
+  <text x="614" y="309" fill="#cbd5e1" font-size="9" font-weight="bold">DSA / JAVA / GIT · PRACTISE</text>
 
 </svg>
