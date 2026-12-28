@@ -287,7 +287,7 @@ Combines drone management, field monitoring, computer vision and AI inference in
 
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv&theme=dark&perline=4" alt="AI ML"/>
 
--261,7 +255,7 Machine Learning · Deep Learning · CNNs · Computer Vision · NLP · LLMs · G
+Machine Learning · Deep Learning · CNNs · Computer Vision · NLP · LLMs · G
 
 <br/><br/>
 
@@ -295,7 +295,7 @@ Combines drone management, field monitoring, computer vision and AI inference in
 
 <img src="https://skillicons.dev/icons?i=python,java,js,ts,c,html,css&theme=dark&perline=7" alt="languages"/>
 
--270,10 +264,12 Python for AI/ML · Java for DSA · JavaScript/TypeScript for applications
+Python for AI/ML · Java for DSA · JavaScript/TypeScript for applications
 </sub>
 
 </td>
@@ -308,7 +308,7 @@ Combines drone management, field monitoring, computer vision and AI inference in
 
 <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,nextjs,react&theme=dark&perline=5" alt="software engineering"/>
 
--283,7 +279,7 REST APIs · Backend Development · Full-Stack Development · API Integration ·
+REST APIs · Backend Development · Full-Stack Development · API Integration ·
 
 <br/><br/>
 
@@ -316,7 +316,7 @@ Combines drone management, field monitoring, computer vision and AI inference in
 
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,aws,azure,git,github&theme=dark&perline=8" alt="data infrastructure"/>
 
--292,27 +288,65 PostgreSQL · MongoDB · Redis · Docker · AWS · Azure · Git · CI/CD · Clou
+PostgreSQL · MongoDB · Redis · Docker · AWS · Azure · Git · CI/CD · Clou
 </sub>
 
 </td>
