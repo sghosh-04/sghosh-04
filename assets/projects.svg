@@ -1,0 +1,76 @@
+<svg width="960" height="350" viewBox="0 0 960 350" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F8D477"/>
+      <stop offset="1" stop-color="#A87932"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#20251F"/>
+      <stop offset="1" stop-color="#111611"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="350" rx="12" fill="#0D110E"/>
+  <rect x="1" y="1" width="958" height="348" rx="11" stroke="#5D512F" stroke-width="2"/>
+
+  <!-- Heading -->
+  <text x="30" y="39" fill="#F4D68A" font-family="monospace" font-size="19" font-weight="bold" letter-spacing="2">
+    FEATURED QUESTS
+  </text>
+  <text x="30" y="58" fill="#829080" font-family="monospace" font-size="10">
+    SELECTED BUILDS // PROJECT ARCHIVE
+  </text>
+  <path d="M30 72H930" stroke="#3D432F" stroke-width="1"/>
+
+  <!-- Project 1 -->
+  <a href="https://github.com/sghosh-04/RetailMind_AI">
+    <g>
+      <rect x="30" y="88" width="435" height="108" rx="7" fill="url(#panel)" stroke="#C49A4A" stroke-width="1.5"/>
+      <rect x="30" y="88" width="5" height="108" rx="2" fill="#E5B95E"/>
+      <text x="52" y="115" fill="#E9C46A" font-family="monospace" font-size="10" letter-spacing="1.5">01 // SAAS • AI</text>
+      <text x="52" y="142" fill="#F5F0DF" font-family="monospace" font-size="17" font-weight="bold">RETAILMIND AI</text>
+      <text x="52" y="163" fill="#A9B5A4" font-family="monospace" font-size="11">AI-powered retail intelligence platform</text>
+      <text x="52" y="181" fill="#7D9B79" font-family="monospace" font-size="10">PYTHON / AWS / GENAI</text>
+      <text x="430" y="119" fill="#E9C46A" font-family="monospace" font-size="17">↗</text>
+    </g>
+  </a>
+
+  <!-- Project 2 -->
+  <a href="https://github.com/sghosh-04/DataSherlock-AI">
+    <g>
+      <rect x="495" y="88" width="435" height="108" rx="7" fill="url(#panel)" stroke="#638D9B" stroke-width="1.5"/>
+      <rect x="495" y="88" width="5" height="108" rx="2" fill="#79B6C6"/>
+      <text x="517" y="115" fill="#88C6D5" font-family="monospace" font-size="10" letter-spacing="1.5">02 // DATA • AI</text>
+      <text x="517" y="142" fill="#F5F0DF" font-family="monospace" font-size="17" font-weight="bold">DATASHERLOCK AI</text>
+      <text x="517" y="163" fill="#A9B5A4" font-family="monospace" font-size="11">Multi-agent data quality and BI platform</text>
+      <text x="517" y="181" fill="#7D9B79" font-family="monospace" font-size="10">FASTAPI / NEXT.JS / AZURE AI</text>
+      <text x="895" y="119" fill="#88C6D5" font-family="monospace" font-size="17">↗</text>
+    </g>
+  </a>
+
+  <!-- Project 3 -->
+  <a href="https://github.com/sghosh-04/online-retail-sql-analysis">
+    <g>
+      <rect x="30" y="214" width="435" height="108" rx="7" fill="url(#panel)" stroke="#8B9B6B" stroke-width="1.5"/>
+      <rect x="30" y="214" width="5" height="108" rx="2" fill="#A9C17B"/>
+      <text x="52" y="241" fill="#B5D18A" font-family="monospace" font-size="10" letter-spacing="1.5">03 // DATA • ANALYTICS</text>
+      <text x="52" y="268" fill="#F5F0DF" font-family="monospace" font-size="17" font-weight="bold">ONLINE RETAIL SQL</text>
+      <text x="52" y="289" fill="#A9B5A4" font-family="monospace" font-size="11">Retail data exploration and business insights</text>
+      <text x="52" y="307" fill="#7D9B79" font-family="monospace" font-size="10">SQL / DATA ANALYSIS</text>
+      <text x="430" y="245" fill="#B5D18A" font-family="monospace" font-size="17">↗</text>
+    </g>
+  </a>
+
+  <!-- Project 4 -->
+  <a href="https://github.com/saygh25/digital_twin_oil_field">
+    <g>
+      <rect x="495" y="214" width="435" height="108" rx="7" fill="url(#panel)" stroke="#A47D9D" stroke-width="1.5"/>
+      <rect x="495" y="214" width="5" height="108" rx="2" fill="#C69BC1"/>
+      <text x="517" y="241" fill="#D4A9CE" font-family="monospace" font-size="10" letter-spacing="1.5">04 // DIGITAL TWIN • AI</text>
+      <text x="517" y="268" fill="#F5F0DF" font-family="monospace" font-size="17" font-weight="bold">DIGITAL TWIN OIL FIELD</text>
+      <text x="517" y="289" fill="#A9B5A4" font-family="monospace" font-size="11">Intelligent oil field digital twin system</text>
+      <text x="517" y="307" fill="#7D9B79" font-family="monospace" font-size="10">PYTHON / DIGITAL TWIN / AI</text>
+      <text x="895" y="245" fill="#D4A9CE" font-family="monospace" font-size="17">↗</text>
+    </g>
+  </a>
+</svg>
