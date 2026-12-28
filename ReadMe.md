@@ -24,72 +24,7 @@
 
 </div>
 
-## <samp>$ whoami</samp>
-
-<table border="0" width="100%">
-<tr>
-
-<td width="60%" valign="top">
-
-<samp>B.Tech CSE (Artificial Intelligence) · IEM · CGPA 9.3/10</samp>
-
-<br/><br/>
-
-I'm an **AI/ML-focused software developer** interested in building intelligent systems from model to production.
-
-I work across **machine learning, computer vision, NLP, generative AI, backend engineering and full-stack development**, with a focus on turning AI ideas into reliable, usable software.
-
-I enjoy working across the engineering lifecycle — from understanding data and designing models to building APIs, databases, applications and deploying systems to the cloud.
-
-> <samp>build the model. engineer the system. ship the product.</samp>
-
-<br/>
-
-<samp>FOCUS</samp>
-
-- 🧠 **AI / ML** — Deep Learning · NLP · Computer Vision · LLMs
-- ⚙️ **SDE** — DSA · OOP · REST APIs · Backend · System Design
-- 🏗️ **Full-Stack** — React · Next.js · FastAPI · Node.js
-- 🗄️ **Data** — PostgreSQL · SQL · MongoDB · Redis · Power BI
-- ☁️ **Cloud & DevOps** — AWS · Azure · Docker · Vercel · Git
-
-
-
-
-
-<br/>
-
-<samp>OPEN TO</samp>
-
-- AI/ML Engineering
-- Software Development
-- Backend Engineering
-- Full-Stack Engineering
-- AI-powered product development
-- Research & Applied AI
-
-
-
-
-
-
-</td>
-
-<td width="4%"></td>
-
-<td width="36%" valign="middle" align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="230" alt="coding"/>
-Research & Applied AI
-<sub><samp>// learning → building → shipping</samp></sub>
-
-</td>
-
-</tr>
-</table>
-
-<br/>
-
+<img src="./assets/profile.svg" width="100%"/>
 
 
 ## <samp>$ ls ~/projects</samp>
