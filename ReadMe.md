@@ -13,26 +13,16 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=1600&color=7EE787&center=true&vCenter=true&multiline=false&width=720&height=30&lines=building+AI+systems+that+work+in+the+real+world;AI%2FML+%C2%B7+software+engineering+%C2%B7+full-stack+development;computer+vision+%C2%B7+NLP+%C2%B7+generative+AI;model+%E2%86%92+API+%E2%86%92+database+%E2%86%92+product+%E2%86%92+deployment" alt="typing"/>
 
-<br/><br/>
+<br/>
 
-<a href="https://github.com/sghosh-04">
-<img src="https://img.shields.io/badge/-sghosh--04-0d1117?style=flat-square&logo=github&logoColor=c9d1d9" alt="github"/>
-</a>&nbsp;
-
-
-<a href="https://www.linkedin.com/in/sayurighosh/">
-<img src="https://img.shields.io/badge/-LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="linkedin"/>
-</a>&nbsp;
-
-<a href="mailto:sayurighosh2021@gmail.com">
-<img src="https://img.shields.io/badge/-sayurighosh2021%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=8b949e" alt="email"/>
-</a>&nbsp;
-
-<img src="https://komarev.com/ghpvc/?username=sghosh-04&style=flat-square&color=7ee787&label=profile+views" alt="profile views"/>
+<p align="center">
+  <a href="https://github.com/sghosh-04"><img height="64" src="https://img.shields.io/badge/GitHub-sghosh--04-7ee787?style=flat-square&logo=github&logoColor=white&labelColor=555555" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/sayurighosh/"><img height="64" src="https://img.shields.io/badge/LinkedIn-sayurighosh-7ee787?style=flat-square&labelColor=555555" alt="LinkedIn"/></a>
+  <a href="mailto:sayurighosh2021@gmail.com"><img height="64" src="https://img.shields.io/badge/Email-sayurighosh2021%40gmail.com-7ee787?style=flat-square&logo=gmail&logoColor=white&labelColor=555555" alt="Email"/></a>
+  <img height="64" src="https://komarev.com/ghpvc/?username=sghosh-04&style=flat-square&color=7ee787&label=profile+views" alt="Profile views"/>
+</p>
 
 </div>
-
-<br/>
 
 ## <samp>$ whoami</samp>
 
