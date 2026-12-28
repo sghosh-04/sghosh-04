@@ -3,6 +3,11 @@
      theme: github-dark terminal · accent #7ee787
 
 ────────────────────────────────────────────────────────────── -->
+<div align="center">
+
+<img src="./assets/hero.png" width="100%" />
+
+<br/>
 
 <div align="center">
 
